@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>DebugForge</title>
+        <link rel="stylesheet" href="index.css">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&display=swap" rel="stylesheet">
+    </head>
+    
+    <body>
+
+        <div class="code-bg code1">
+            undefined method 
+        </div>
+        <div class="code-bg code2">
+            npm Err! dependency Conflict
+        </div>
+        <div class="code-bg code3">
+            RSpec::ExpectationNotMetError
+        </div>
+        <div class="code-bg code4">
+            ECONNREFUSED localhost:3000
+        </div>
+        <div class="code-bg code5">
+            bundle exec rspec
+        </div>
+
+        <div class="floating floating1"></div>
+        <div class="floating floating2"></div>
+        <div class="floating floating3"></div>
+        <div class="floating floating4"></div>
+
+        <div class="bg">
+            <div class="box">
+                <h1 class="logo">DebugForge</h1>
+                <p class="p">
+                    Debugging Dashboard
+                </p>
+                <div class="terminal">
+                    <div class="dot">
+                        <span class="red"></span>
+                        <span class="yellow"></span>
+                        <span class="green"></span>
+                    </div>
+                    <p style="font-family:'Orbitron', sans-serif;">System Analyzer</p>
+                </div>
+                <textarea id="input" placeholder="Paste your stack traces, CI logs, or terminal errors here..."></textarea>
+
+                 <div id="output"></div>     
+
+                <button onclick="analyzeLogs()">
+                    Analyze Logs
+                </button>
+
+                <div id="loading">
+                    <span class="typing">
+                    </span>
+                </div>     
+  
+            </div>
+        </div>
+        <script src="main.js"></script>
+    </body>
+</html>
